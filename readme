@@ -1,0 +1,46 @@
+## Task 5: Decision Trees and Random Forests
+
+
+This project demonstrates classification using Decision Trees and Random Forests on the Heart Disease Dataset.
+The objective is to predict whether a patient has Heart Disease (1) or No Disease (0) based on diagnostic measurements.
+
+## Project Structure
+task5_decision_trees_random_forest/
+│
+├── heart.csv               # Dataset
+├── main.py                 # Entry point to run the full pipeline
+├── data_loader.py          # Loads dataset
+├── preprocess.py           # Handles missing values, encoding, scaling, splitting
+├── model.py                # Builds Decision Tree & Random Forest models
+├── visualize.py            # Visualizes decision tree, feature importance, ROC curve
+├── requirements.txt        # Dependencies
+└── README.md               # Project description
+
+## Installation
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+🚀 Run the Project
+
+Run the main script:
+
+python main.py
+
+## Output
+
+Decision Tree results (precision, recall, f1-score, accuracy, ROC-AUC)
+
+Pruned Decision Tree results (controlled depth for generalization)
+
+Random Forest performance
+## Visualizations:
+
+Decision Tree Graph
+
+Confusion Matrix
+
+ROC Curve
+
+Feature Importance
